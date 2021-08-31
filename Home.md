@@ -46,6 +46,8 @@ Created an HTML document named "index.html" and placed it in the source folder
 
 ![](https://github.com/SupriyaGajula/ICP_1/blob/main/Images_ICP1/Picture17.png)
 
+![](https://github.com/SupriyaGajula/ICP_1/blob/main/Images_ICP1/Capture11.PNG)
+
 Step 5:
 Wrote about the repository I created in README.MD file
 
