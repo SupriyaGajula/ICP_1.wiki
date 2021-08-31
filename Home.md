@@ -1,4 +1,4 @@
-Welcome to the ICP_1 wiki!
+# Welcome to the ICP_1 wiki!
 
 In Class Programming 1
 
@@ -80,6 +80,7 @@ Synced both local repositories with the source and documentation folders with th
 Step 10:
 Fork any existing repository
 
+![](https://github.com/SupriyaGajula/ICP_1/blob/main/Images_ICP1/Capture10.PNG)
 
 
-
+## Thank you :)
